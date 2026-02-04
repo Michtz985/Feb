@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  gap: 20px;
+  
+}
+
+.imagen{
+    max-width: 500px;
+    max-height: 500px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 30px 35px rgb(0, 0, 0);
+    
+}
+
+.imagen1{
+   width: 300px;
+   height: 260px;
+   animation: plano 3s infinite alternate;
+   border-radius: 15px;
+   box-shadow: 0 100px 100px rgba(0,0,0,0.4);
+   margin-left: 35px;
+}
+
+@keyframes plano{
+    0% {transform: translateY(-70px);}                    /* translateX es para los laterales y con Y todo hacia arriba*/
+    50% {transform: translateY(130px);} 
+    100% {transform: translateY(0);}
+}
+
+.imagen2{
+    width: 250px;
+    height: 250px;
+    animation: plano2 3s ease-in-out infinite alternate;
+    border-radius: 12px;
+    box-shadow: 0 100px 100px rgba(0,0,0,0.4);
+    margin-right: 35px;
+
+}
+
+@keyframes plano2{
+   0% {transform: translateY(70px);}
+   50% {transform: translateY(-130px);}
+   100% {transform: translateY(0);}
+}
+
+
+.contenedorbox{
+    border-radius: 10px;
+    background-color: #3e002d;
+    display: flex;
+    height: 35px;
+    width: 180px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    box-shadow:0 15px 25px rgb(0, 0, 0);
+    padding: 8px 10px;
+    margin: auto;
+
+    
+}
+
+body {
+    background-color:blueviolet ;
+    animation: fondo 3.5s ease-in-out infinite alternate;
+}
+
+@keyframes fondo {
+  0%   { background-color: #050a30; }
+  25%  { background-color: #0b1d51; }
+  50%  { background-color: #2b1055; }
+  75%  { background-color: #120136; }
+}
+
+.contenedor1{
+    background: radial-gradient(#af0505,#3e002d);
+    border-radius: 2px;
+    
+}
+
+h1{
+    text-align: center;
+    animation: cora 5s ease-in-out infinite alternate;
+}
+
+@keyframes cora{
+    0% {transform: translateX(400px);}                    /* translateX es para los laterales y con Y todo hacia arriba*/
+    50% {transform: translateX(-150px);} 
+    100% {transform: translateX(0);}
+}
+
+.contenedor2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  background: radial-gradient(#af0505,#3e002d);
+  margin: auto;
+  width: 100px;
+  height: 50px;
+  border-radius: 8px;
+}
+
+.texto{
+    color: aliceblue;
+    display: flex;
+    white-space: nowrap;
+    font-family: cursive;
+    
+}
+
+/*
+//////////////////////////////////////////////////////////////////////////////////////////////////
+*/
+@media (max-width: 480px) {
+
+  /* RESET BÁSICO */
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* CONTENEDOR PRINCIPAL */
+  .contenedor {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    min-height: 80vh;
+    padding: 20px 0;
+  }
+
+  /* IMÁGENES */
+  .imagen,
+  .imagen1,
+  .imagen2 {
+    width: 100%;
+    max-width: 85%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 14px;
+  }
+
+  /* ANIMACIONES SUAVES (NO DESORDENAN) */
+  .imagen1 {
+    animation: planoMobile 3s ease-in-out infinite alternate;
+  }
+
+  .imagen2 {
+    animation: plano2Mobile 3s ease-in-out infinite alternate;
+  }
+
+  @keyframes planoMobile {
+    0% { transform: translateY(-12px); }
+    50% { transform: translateY(12px); }
+    100% { transform: translateY(0); }
+  }
+
+  @keyframes plano2Mobile {
+    0% { transform: translateY(12px); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+  }
+
+  /* TEXTO Y TÍTULO */
+  h1 {
+    font-size: 1.3rem;
+    text-align: center;
+    padding: 10px;
+    animation: coraMobile 4s ease-in-out infinite alternate;
+  }
+
+  @keyframes coraMobile {
+    0% { transform: translateX(20px); }
+    50% { transform: translateX(-20px); }
+    100% { transform: translateX(0); }
+  }
+
+  /* BOTÓN */
+  .contenedorbox {
+    width: auto;
+    padding: 10px 16px;
+    margin: 20px auto;
+  }
+
+  .texto {
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css?family=Sacramento');
+
+#card {
+   height:500px;
+   width:800px;
+   margin:5em auto;
+   position: fixed;
+  top: -15px;
+   left: 25%;
+   display:flex;
+   visibility:hidden;
+}
+#card h2 {
+   font-size:3em;
+   margin:0;
+   color:pink;
+   text-align: center;
+}
+#card p {
+   font-size: 1.5em;
+   text-align: justify;
+   padding-left: 30px; /* Espacio en blanco a la izquierda */
+   padding-right: 30px; /* Espacio en blanco a la derecha */
+}
+
+
+.side {
+  
+   height:550px;
+   width:400px;
+/*    border:1px solid red; */
+   padding:10px;
+}
+.side.one {
+   width:320px;
+   transform:skew(10deg,20deg);
+   background:linear-gradient(90deg, #fff, #fff 40%, #ddd);
+   box-shadow: 0 100px 200px rgb(0, 0, 0);
+   background-image: url(spacee.jpg);
+
+}
+.side.two {
+   transform:skew(10deg,-15deg);
+   background:linear-gradient(-90deg, #fff, #fff 40%, #f0f0f0);
+   box-shadow: 0 100px 200px rgb(0, 0, 0);
+   background-image: url(spacee.jpg);
+
+
+}
+
+body {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 100vh;
+   font-family: cursive;
+   background-color: red;
+   overflow: hidden;
+   animation: fondo 4s ease-in-out infinite alternate;
+ }
+
+@keyframes fondo{
+    0%{background-color:rgb(170, 16, 16);}
+     25%{background-color: rgb(83, 13, 8);}
+      50%{background-color:rgb(56, 2, 63);}
+       75%{background-color: rgb(36, 3, 48);}
+}
+ 
+.colort{
+   color: blanchedalmond;
+}
+
+.cancion{
+  width: 350px;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  display: flex;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 10px 10px rgb(24, 9, 233);
+}
+
+/*
+/////////////////////////////////////////////////////////////////////////////////////////////
+*/
+
+@media (max-width: 480px) {
+
+  body {
+    height: auto;
+    padding: 20px;
+  }
+
+  #card {
+    position: relative;
+    width: 100%;
+    height: auto;
+    left: 0;
+    top: 0;
+    margin: auto;
+    flex-direction: column;
+  }
+
+  .side {
+    width: 100%;
+    height: auto;
+    transform: none;            /* 🔥 clave para móvil */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+  }
+
+  .side.one,
+  .side.two {
+    width: 100%;
+    transform: none;
+    background-size: cover;
+    background-position: center;
+  }
+
+  #card h2 {
+    font-size: 1.6rem;
+    margin-top: 10px;
+  }
+
+  #card p {
+    font-size: 1rem;
+    padding: 10px 15px;
+  }
+
+  .cancion {
+    width: 90%;
+    max-width: 300px;
+  }
+}
